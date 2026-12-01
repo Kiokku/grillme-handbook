@@ -177,7 +177,7 @@ function App() {
   };
 
   const exportNotes = () => {
-    const lines = ['# 《拷问之书 · mattpocock/skills 交互式读本》学习笔记', ''];
+    const lines = ['# 《追问之艺 · mattpocock/skills 交互式读本》学习笔记', ''];
     for (const ch of CHAPTERS) {
       const txt = (saved.notes?.[ch.id] || '').trim();
       if (txt) {
@@ -217,7 +217,7 @@ function App() {
     if (route.view === 'review') return '复习、笔记与提示词库';
     if (route.view === 'sources') return '版本快照与资料来源';
     if (currentChapter) return `第 ${currentChapter.num} 章 · ${currentChapter.title}`;
-    return '拷问之书';
+    return '追问之艺';
   }, [route.view, currentChapter]);
 
   const renderNavBody = () => (
@@ -225,7 +225,7 @@ function App() {
       <button type="button" className="sidebar-brand" onClick={() => navigate('prologue')}>
         <BrandMark size={30} />
         <span className="brand-text">
-          <span className="brand-title">拷问之书</span>
+          <span className="brand-title">追问之艺</span>
           <span className="brand-sub">mattpocock/skills · v1.3.2</span>
         </span>
       </button>

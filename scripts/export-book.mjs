@@ -59,7 +59,7 @@ const outHtml = html
   );
 
 await mkdir('output', { recursive: true });
-await writeFile('output/拷问之书.html', outHtml);
+await writeFile('output/追问之艺.html', outHtml);
 console.log(
-  `Exported output/拷问之书.html (${Math.round(Buffer.byteLength(outHtml) / 1024)} KiB), including font, favicon, and ${illusCount} illustrations.`
+  `Exported output/追问之艺.html (${Math.round(Buffer.byteLength(outHtml) / 1024)} KiB), including font, favicon, and ${illusCount} illustrations.`
 );

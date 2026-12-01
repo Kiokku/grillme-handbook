@@ -18,11 +18,11 @@ const ALL_CHAPTERS = [
   'ch12-beta-governance',
 ];
 
-test.describe('拷问之书 · mattpocock/skills 交互式读本（全书 12 章）', () => {
+test.describe('追问之艺 · mattpocock/skills 交互式读本（全书 12 章）', () => {
   test('cover & prologue render cleanly with Lab 00 Router Triage and zero axe violations', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/');
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('拷问');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('追问');
 
     // Lab 00 scenario switching
     await page.getByRole('tab', { name: '接手一个迷雾重重的超大工程 / 绿地项目' }).click();
@@ -153,10 +153,10 @@ test.describe('拷问之书 · mattpocock/skills 交互式读本（全书 12 章
       }
       return route.continue();
     });
-    const offlinePath = path.resolve('output/拷问之书.html');
+    const offlinePath = path.resolve('output/追问之艺.html');
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto(`file://${offlinePath}`);
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('拷问');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('追问');
     await page.getByRole('button', { name: /直奔第 01 章/ }).click();
     await expect(page.getByRole('heading', { level: 1 })).toContainText('先拷问，再写码');
   });

@@ -1,4 +1,4 @@
-# 《拷问之书》第二期剩余插图计划（6 张 · 待生图配额恢复）
+# 《追问之艺》第二期剩余插图计划（6 张 · 待生图配额恢复）
 
 > 第一期已成功生成、人工目检通过并接入线上与离线单文件版 **7 张**插图（覆盖序章 + 第 01–06 章完整一、二两篇）：
 > `00-skills-panorama.jpg`、`01-grilling-frontier.jpg`（锚定样图）、`02-ubiquitous-language.jpg`、`03-wayfinder-fog.jpg`、`04-smart-zone-boundaries.jpg`、`05-tracer-bullets.jpg`、`06-tdd-and-frontier.jpg`。

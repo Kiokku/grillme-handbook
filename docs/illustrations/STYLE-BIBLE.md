@@ -1,4 +1,4 @@
-# 《拷问之书》专属插图与信息图风格圣经（STYLE-BIBLE v1 · 基于 Matt Pocock 卡通形象参考图）
+# 《追问之艺》专属插图与信息图风格圣经（STYLE-BIBLE v1 · 基于 Matt Pocock 卡通形象参考图）
 
 > 基于用户提供的 Matt Pocock 卡通参考图（`docs/illustrations/references/ref-matt-pocock.jpg`），沿用 `pstackbook` 验证成功的「参考图锚定 + 风格圣经 + 分文件 Prompt」工作流定稿。
 
@@ -7,7 +7,7 @@
 ## 1. 全局配置
 
 ```yaml
-project: 拷问之书 · mattpocock/skills 交互式读本
+project: 追问之艺 · mattpocock/skills 交互式读本
 language: zh-CN
 aspect_ratio: 16:9
 resolution: high (16:9 comic-ink & editorial watercolor drafting infographic)

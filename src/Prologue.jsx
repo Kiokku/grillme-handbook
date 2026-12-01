@@ -57,10 +57,10 @@ export default function Prologue({ onSelectChapter, onNavigate, onOpenAtlas }) {
           mattpocock/skills {VERSION} · commit {REVISION.slice(0, 7)} · MIT
         </span>
         <h1 className="cover-h1">
-          先<em>拷问</em>清楚，再让 Agent 写代码
+          先<em>追问</em>清楚，再让 Agent 写代码
         </h1>
         <p className="cover-sub">
-          《拷问之书》把 Matt Pocock 开源的 <strong>40 个工程与效率技能</strong>（27 个正式插件技能 + 9 个 Beta + 4 个冻结工具）拆解为 12 章交互式读本。不堆魔法提示词，带你从源码与访谈还原背后的三本老书：<strong>《程序员修炼之道》《领域驱动设计》《软件设计哲学》</strong>。
+          《追问之艺》把 Matt Pocock 开源的 <strong>40 个工程与效率技能</strong>（27 个正式插件技能 + 9 个 Beta + 4 个冻结工具）拆解为 12 章交互式读本。不堆魔法提示词，带你从源码与访谈还原背后的三本老书：<strong>《程序员修炼之道》《领域驱动设计》《软件设计哲学》</strong>。
         </p>
 
         <div className="cover-cta-row">

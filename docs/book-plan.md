@@ -1,8 +1,8 @@
-# 《拷问之书 · mattpocock/skills 交互式读本》全书规划方案
+# 《追问之艺 · mattpocock/skills 交互式读本》全书规划方案
 
 ## 1. 产品定位与书名
 
-- **书名**：**《拷问之书 · mattpocock/skills 交互式读本》**（*The Grill-Me Handbook*）
+- **书名**：**《追问之艺 · mattpocock/skills 交互式读本》**（*The Grill-Me Handbook*）
 - **副标题**：从 `/grill-me` 到 `/wayfinder`：用经典软件工程基本功驾驭 Coding Agent
 - **目标读者**：
   1. **想立刻用起来的工程师（速览路径 ~25 分钟）**：听过 `/grill-me` 或 `mattpocock/skills`，想快速搞懂 40 个技能怎么装、先用哪几个、每个技能在工作流里的位置。
@@ -39,4 +39,4 @@
 2. **多文件 Tab 原文抽屉**：宽屏右侧固定展示本章关联的原始 `SKILL.md` 与子文档（保留行号、滚动同步高亮、可暂停跟随、`Cmd+K` 跳转锁定文件）；窄屏用原生 `<dialog closedby="any">` 模态查看。
 3. **`Cmd+K` 五维全景速查图谱**：按「工作流场景 / 27 正式技能 / 9 Beta + 4 Frozen / 核心工程概念与引导词 / 经典著作出处」瞬间检索直达。
 4. **内联术语弹层 + 本地进度/笔记/间隔复习**：`localStorage` 独立 key `grillme-book-v1`，支持 1/3/7/14 天间隔复习与 Markdown 笔记导出。
-5. **零依赖离线单文件导出**：`npm run export` 生成 `output/拷问之书.html`，字体、插图、徽标与 40 个技能源码全部内联。
+5. **零依赖离线单文件导出**：`npm run export` 生成 `output/追问之艺.html`，字体、插图、徽标与 40 个技能源码全部内联。

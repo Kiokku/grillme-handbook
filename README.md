@@ -1,4 +1,4 @@
-# 拷问之书 · mattpocock/skills 交互式读本
+# 追问之艺 · mattpocock/skills 交互式读本
 
 在线阅读：[https://kiokku.github.io/grillme-handbook/](https://kiokku.github.io/grillme-handbook/)
 
@@ -13,14 +13,14 @@
   - **第三篇 · 质量、排障与常青**：07 架构深模块 · 08 双轴审查、实证 PR 与六阶段排障 · 09 外部需求分诊与人工向导
   - **第四篇 · 驯化你的 Agent 环境**：10 写给 Agent 读的文档与复盘进化 · 11 `/teach` 认知科学 · 12 实验室前瞻与仓库克制哲学
 - **五维全景速查图谱（`Cmd+K`）**：覆盖全部 27 个正式插件技能、9 个 Beta（`in-progress/`）、4 个冻结工具（`misc/`）、6 类开发现场、12 个核心引导词与 7 本经典软件工程著作。
-- **离线单文件导出**：`npm run export` 打包出零外部网络请求的 `output/拷问之书.html`，字体、图标、全套章节插图与全部源码快照全部内联。
+- **离线单文件导出**：`npm run export` 打包出零外部网络请求的 `output/追问之艺.html`，字体、图标、全套章节插图与全部源码快照全部内联。
 
 ## 本地运行与测试
 
 - 安装依赖：`npm install`
 - 开发预览：`npm run dev`
 - 生产构建：`npm run build`
-- 导出单文件离线版：`npm run export`（产物位于 `output/拷问之书.html`）
+- 导出单文件离线版：`npm run export`（产物位于 `output/追问之艺.html`）
 - 运行 Playwright 与 Axe 无障碍验证：`npm test`
 
 ## 规划与资料文档

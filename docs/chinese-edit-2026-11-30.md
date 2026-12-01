@@ -1,6 +1,6 @@
 # 中文书稿去 AI 味润色记录 · 2026-11-30
 
-本轮遵循本地 `humanizer-zh`（基于 Humanizer-zh PR 39）与 `mow-repo2ebook/references/DESLOP.md` 规则，对《拷问之书》全书散文正文执行扫描、逐条人工改写与事实边界核对。
+本轮遵循本地 `humanizer-zh`（基于 Humanizer-zh PR 39）与 `mow-repo2ebook/references/DESLOP.md` 规则，对《追问之艺》全书散文正文执行扫描、逐条人工改写与事实边界核对。
 
 ## 一、扫描与改写统计
 

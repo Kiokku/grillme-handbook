@@ -1,5 +1,5 @@
 ---
-name: 拷问之书 · mattpocock/skills 交互式读本
+name: 追问之艺 · mattpocock/skills 交互式读本
 description: 温暖精密的英式工程蓝图工作室（继承感知之书与后厨之艺的静谧阅读骨架，融合 Matt Pocock 蓝图钴蓝与漫画明黄语汇）
 colors:
   primary: "oklch(.44 .135 248)"
@@ -41,7 +41,7 @@ typography:
     fontSize: ".83em"
 ---
 
-# Design System: 拷问之书 · mattpocock/skills 交互式读本
+# Design System: 追问之艺 · mattpocock/skills 交互式读本
 
 ## Creative North Star
 **"英式工程蓝图工作室（Warm Atelier & Blueprint Desk）"** —— 在《感知之书》的冷调动效实验室与《后厨之艺》的焦糖红薯暖调后厨之外，为 Matt Pocock 的工程纪律找到专属气质：**象牙绘图纸暖白底色 + 牛津深蓝图主色 + 漫画惊叹明黄点缀**。色彩直接呼应用户提供的 Matt Pocock 卡通参考图（天蓝背景与三道明黄惊叹射线），同时保持全天候长文阅读的温润与高对比度（正文与主色对比度均 ≥ 5.5:1）。

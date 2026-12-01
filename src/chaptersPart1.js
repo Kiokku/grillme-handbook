@@ -1,4 +1,4 @@
-// Chapters 01–06 of 《拷问之书 · mattpocock/skills 交互式读本》
+// Chapters 01–06 of 《追问之艺 · mattpocock/skills 交互式读本》
 
 export const CHAPTERS_PART_1 = [
   {

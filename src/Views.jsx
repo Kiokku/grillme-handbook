@@ -391,7 +391,7 @@ export function SourcesView() {
           本书与以下两本中文源码交互读本采用同一套教学与离线单文件工程体系，可按兴趣互参：<br />
           • <a href="https://kiokku.github.io/ui-motion-book/" target="_blank" rel="noreferrer">《感知之书 · UI 动效交互读本》</a>（解读 Emil Kowalski 动效技能库）<br />
           • <a href="https://kiokku.github.io/pstackbook/" target="_blank" rel="noreferrer">《后厨之艺 · pstack 交互式读本》</a>（解读 Lauren Tan `@poteto` 的 `pstack` 工程系统）<br />
-          • 本书：《拷问之书 · mattpocock/skills 交互式读本》（独立中文教学整理，非官方出版物）。
+          • 本书：《追问之艺 · mattpocock/skills 交互式读本》（独立中文教学整理，非官方出版物）。
         </p>
       </section>
     </div>
