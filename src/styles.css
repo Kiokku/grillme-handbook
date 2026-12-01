@@ -740,7 +740,8 @@ dialog::backdrop {
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   overflow: hidden;
-  background: var(--bg);
+  background: var(--panel);
+  aspect-ratio: 16 / 9;
   transition: border-color 140ms ease;
 }
 
@@ -751,9 +752,15 @@ dialog::backdrop {
 .illus-img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
   aspect-ratio: 16 / 9;
   object-fit: cover;
+  opacity: 0;
+  transition: opacity 160ms ease;
+}
+
+.illus-frame-btn.is-loaded .illus-img {
+  opacity: 1;
 }
 
 .illus-caption {

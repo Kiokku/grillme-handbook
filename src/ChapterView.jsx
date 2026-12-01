@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, Copy, ExternalLink } from 'lucide-react';
 import { AtelierIcon } from './Icons';
 import GlossaryText from './GlossaryText';
@@ -30,6 +30,24 @@ export default function ChapterView({
   const prevCh = idx > 0 ? CHAPTERS[idx - 1] : null;
   const nextCh = idx < CHAPTERS.length - 1 ? CHAPTERS[idx + 1] : null;
 
+  useEffect(() => {
+    const urls = [nextCh?.illustration?.src, prevCh?.illustration?.src].filter(Boolean);
+    if (!urls.length) return;
+    const preload = () => {
+      for (const u of urls) {
+        const img = new Image();
+        img.decoding = 'async';
+        img.src = u;
+      }
+    };
+    if (typeof window.requestIdleCallback === 'function') {
+      const id = window.requestIdleCallback(preload, { timeout: 1500 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const t = setTimeout(preload, 350);
+    return () => clearTimeout(t);
+  }, [prevCh?.illustration?.src, nextCh?.illustration?.src]);
+
   const seenTerms = useMemo(() => new Set(), [chapter.id, readMode]);
 
   const copyExecPrompt = () => {
@@ -52,6 +70,7 @@ export default function ChapterView({
         <header className="chapter-header">
           {chapter.illustration && (
             <IllustrationFigure
+              key={chapter.illustration.src}
               variant="banner"
               src={chapter.illustration.src}
               alt={chapter.illustration.alt}
