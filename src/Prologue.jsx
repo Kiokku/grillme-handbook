@@ -151,17 +151,17 @@ export default function Prologue({ onSelectChapter, onNavigate, onOpenAtlas }) {
 
       <div id="prologue-body">
         <section className="prologue-section">
+          <h2>一、谁是 Matt Pocock？为什么是三本 25 年前的老书？</h2>
+          <p>
+            在成为 TypeScript 社区家喻户晓的讲师之前，Matt Pocock 在伦敦做了六年声乐与台词教练，教人唱歌、练口音和念莎士比亚戏剧。2017 年左右他为了搬回英国乡下开始自学写代码，先后进入 Stately（XState 团队）与 Vercel（参与 Turbopack 初版文档），随后凭借 Total TypeScript 课程实现 250 万美元营收。
+          </p>
           <IllustrationFigure
             variant="banner"
             src="./illustrations/00-skills-panorama.jpg"
             alt="mattpocock/skills 工程全景：Matt Pocock 手捧三本软件工程经典，主流程从 /grill-with-docs 走到 /retro"
             caption="图 00 · mattpocock/skills 全景：上层由人类触发编排（User-invoked），底层由模型可调用的原语与词汇支撑（Model-invoked）。"
           />
-          <h2 style={{ marginTop: 22 }}>一、谁是 Matt Pocock？为什么是三本 25 年前的老书？</h2>
-          <p>
-            在成为 TypeScript 社区家喻户晓的讲师之前，Matt Pocock 在伦敦做了六年声乐与台词教练，教人唱歌、练口音和念莎士比亚戏剧。2017 年左右他为了搬回英国乡下开始自学写代码，先后进入 Stately（XState 团队）与 Vercel（参与 Turbopack 初版文档），随后凭借 Total TypeScript 课程实现 250 万美元营收。
-          </p>
-          <p>
+          <p style={{ marginTop: 16 }}>
             2025 年底 Claude Opus 4.5 等前沿模型跨过“可以委派代码”的临界点后，Matt 在 The Pragmatic Engineer 访谈中坦承：单纯讲语法的“知识”已经变得极便宜，真正稀缺且杠杆暴涨的是 John Ousterhout 所说的<strong>战略编程（Strategic Programming）</strong>：界定问题、设计深模块接口、建立紧反馈回路。他在 AI Hero 开源的 <code>mattpocock/skills</code> 迅速突破 33 万 Star 与 3,500 万次 <code>skills.sh</code> 安装，靠的正是把《程序员修炼之道》《领域驱动设计》《软件设计哲学》里的经典概念凝练成了可组合的短 Markdown 技能。
           </p>
           <p>

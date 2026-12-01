@@ -68,17 +68,7 @@ export default function ChapterView({
     <div className="chapter-layout">
       <article className="chapter-main">
         <header className="chapter-header">
-          {chapter.illustration && (
-            <IllustrationFigure
-              key={chapter.illustration.src}
-              variant="banner"
-              src={chapter.illustration.src}
-              alt={chapter.illustration.alt}
-              caption={chapter.illustration.caption}
-            />
-          )}
-
-          <div className="chapter-meta-top" style={{ marginTop: chapter.illustration ? 18 : 0 }}>
+          <div className="chapter-meta-top">
             <span className="chapter-num-label">CHAPTER {chapter.num}</span>
             <code className="chapter-skill-pill">{chapter.skillsTag}</code>
             <span className="badge-full">{chapter.level || '工程精读'}</span>
@@ -117,6 +107,16 @@ export default function ChapterView({
               GitHub 原文 <ExternalLink size={12} aria-hidden="true" />
             </a>
           </div>
+
+          {chapter.illustration && (
+            <IllustrationFigure
+              key={chapter.illustration.src}
+              variant="banner"
+              src={chapter.illustration.src}
+              alt={chapter.illustration.alt}
+              caption={chapter.illustration.caption}
+            />
+          )}
         </header>
 
         <section className="goal-strip">
